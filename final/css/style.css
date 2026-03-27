@@ -1,0 +1,782 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Pacembu', sans-serif;
+    background-color: #f0f4f8;
+    color: #1a1a2e;
+}
+
+/* ========================
+   NAVBAR
+   ======================== */
+nav {
+    background-color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #8c9ab1;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav img {
+    height: 40px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #1a1a2e;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 6px;
+}
+
+nav ul li a:hover {
+    background-color: #8c9ab1;
+    color: white;
+}
+
+/* ========================
+   FOOTER
+   ======================== */
+footer {
+    background-color: #1a1a2e;
+    color: white;
+    padding: 40px;
+    margin-top: 60px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+footer img {
+    height: 30px;
+    filter: brightness(0) invert(1);
+    opacity: 0.7;
+    margin-bottom: 8px;
+    display: block;
+}
+
+footer p {
+    color: rgba(255,255,255,0.6);
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+footer h4 {
+    margin-bottom: 10px;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #8c9ab1;
+}
+
+footer a {
+    display: block;
+    color: rgba(255,255,255,0.6);
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+footer a:hover {
+    color: #8c9ab1;
+}
+
+/* ========================
+   KNAPPER
+   ======================== */
+.knapp {
+    display: inline-block;
+    background-color: #8c9ab1;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    font-family: 'Pacembu', sans-serif;
+    font-size: 15px;
+}
+
+.knapp:hover {
+    background-color: #6b7a91;
+}
+
+.knapp-mork {
+    background-color: #1a1a2e;
+}
+
+.knapp-mork:hover {
+    background-color: #2d2d4a;
+}
+
+/* ========================
+   INDEX - HERO
+   ======================== */
+.hero {
+    background-color: #1a1a2e;
+    color: white;
+    text-align: center;
+    padding: 80px 40px;
+}
+
+.hero img {
+    height: 70px;
+    margin-bottom: 30px;
+    filter: brightness(0) invert(1);
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: rgba(255,255,255,0.65);
+    max-width: 550px;
+    margin: 0 auto 30px auto;
+}
+
+.hero-knapper {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+/* ========================
+   INDEX - SEKSJONER
+   ======================== */
+.seksjon {
+    padding: 60px 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.seksjon h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.seksjon > p {
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.kort-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.kort {
+    background-color: white;
+    border-radius: 8px;
+    padding: 25px;
+    border: 1px solid #dde3ec;
+}
+
+.kort h3 {
+    margin-bottom: 10px;
+}
+
+.kort p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.kort a {
+    color: #8c9ab1;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* ========================
+   DELTE STILER (undersider)
+   ======================== */
+.innhold {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 50px 40px;
+}
+
+.innhold h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.intro {
+    color: #555;
+    margin-bottom: 40px;
+}
+
+/* ========================
+   GRAFISK PROFIL
+   ======================== */
+.seksjon-boks {
+    background-color: white;
+    border: 1px solid #dde3ec;
+    border-radius: 10px;
+    padding: 30px;
+    margin-bottom: 25px;
+}
+
+.seksjon-boks h2 {
+    font-size: 13px;
+    margin-bottom: 20px;
+    color: #8c9ab1;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.logo-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.logo-grid p {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.logo-skisse-bilde {
+    width: 100%;
+    border-radius: 8px;
+    display: block;
+}
+
+.logo-mork {
+    background-color: #1a1a2e;
+    border-radius: 8px;
+    min-height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.logo-mork img {
+    height: 50px;
+    filter: brightness(0) invert(1);
+}
+
+.regel-bar {
+    display: flex;
+    height: 50px;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.rb-60 {
+    flex: 6;
+    background-color: #f0f4f8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 600;
+    color: #888;
+    border: 1px solid #dde3ec;
+}
+
+.rb-30 {
+    flex: 3;
+    background-color: #1a1a2e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 600;
+    color: white;
+}
+
+.rb-10 {
+    flex: 1;
+    background-color: #8c9ab1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 600;
+    color: white;
+}
+
+.farge-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.farge-boks {
+    border-radius: 8px;
+    height: 70px;
+    margin-bottom: 10px;
+}
+
+.farge-navn {
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.farge-koder {
+    font-size: 12px;
+    color: #666;
+    line-height: 1.8;
+}
+
+.type-rad {
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #dde3ec;
+}
+
+.type-rad:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+    margin-bottom: 0;
+}
+
+.type-etikett {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #8c9ab1;
+    margin-bottom: 6px;
+}
+
+.type-stor {
+    font-size: 36px;
+    font-weight: 700;
+    color: #1a1a2e;
+}
+
+.type-liten {
+    font-size: 16px;
+    color: #555;
+}
+
+.type-info {
+    font-size: 13px;
+    color: #888;
+    margin-top: 4px;
+}
+
+.pdf-knapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.pdf-knapp {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 16px;
+    background-color: #f0f4f8;
+    border: 1px solid #dde3ec;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #1a1a2e;
+    text-decoration: none;
+    font-family: 'Pacembu', sans-serif;
+}
+
+.pdf-knapp:hover {
+    border-color: #8c9ab1;
+    color: #6b7a91;
+}
+
+.pdf-tag {
+    background-color: #8c9ab1;
+    color: white;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+/* ========================
+   VIDEO
+   ======================== */
+
+.video-options {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+
+.option {
+    width: 300px;
+    background: #1e1e1e;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+.option video {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+}
+
+.option p {
+    margin: 0 0 8px;
+    color: white;
+    font-weight: bold;
+}
+/* ========================
+   QUIZ
+   ======================== */
+.quiz-container {
+    max-width: 620px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+#start-skjerm {
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+    border: 1px solid #dde3ec;
+    text-align: center;
+}
+
+#start-skjerm h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+#start-skjerm > p {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    text-align: left;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px 14px;
+    border: 2px solid #dde3ec;
+    border-radius: 8px;
+    font-family: 'Pacembu', sans-serif;
+    font-size: 15px;
+    margin-bottom: 15px;
+    outline: none;
+}
+
+input[type="text"]:focus {
+    border-color: #8c9ab1;
+}
+
+.hs-boks {
+    background-color: #f0f4f8;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 25px;
+    text-align: left;
+}
+
+.hs-boks h3 {
+    font-size: 14px;
+    margin-bottom: 12px;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.hs-rad {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 10px;
+    border-radius: 6px;
+    margin-bottom: 5px;
+    border: 1px solid #dde3ec;
+    background-color: white;
+    font-size: 14px;
+}
+
+#quiz-skjerm {
+    display: none;
+}
+
+.fremdrift-rad {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.fremdrift-bakgrunn {
+    flex: 1;
+    height: 8px;
+    background-color: #dde3ec;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+#fremdrift {
+    height: 100%;
+    background-color: #8c9ab1;
+    border-radius: 4px;
+    transition: width 0.3s;
+    width: 0%;
+}
+
+#fremdrift-tekst {
+    font-size: 14px;
+    font-weight: 600;
+    color: #888;
+}
+
+#avdeling {
+    display: inline-block;
+    background-color: #f0f4f8;
+    color: #6b7a91;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 99px;
+    border: 1px solid #dde3ec;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#sporsmal-tekst {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+
+#video-omrade {
+    display: none;
+    margin-bottom: 20px;
+}
+
+#svar-liste {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.svar-knapp {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    background-color: white;
+    border: 2px solid #dde3ec;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'Pacembu', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    text-align: left;
+    transition: border-color 0.15s;
+    width: 100%;
+}
+
+.svar-knapp:hover:not(:disabled) {
+    border-color: #8c9ab1;
+    background-color: #f0f4f8;
+}
+
+.bokstav {
+    width: 30px;
+    height: 30px;
+    background-color: #f0f4f8;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 13px;
+    color: #8c9ab1;
+    flex-shrink: 0;
+}
+
+.svar-knapp.riktig {
+    border-color: #22c55e;
+    background-color: #f0fdf4;
+}
+
+.svar-knapp.riktig .bokstav {
+    background-color: #22c55e;
+    color: white;
+}
+
+.svar-knapp.feil {
+    border-color: #ef4444;
+    background-color: #fff5f5;
+}
+
+.svar-knapp.feil .bokstav {
+    background-color: #ef4444;
+    color: white;
+}
+
+.tilbakemelding {
+    display: none;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.riktig-melding {
+    background-color: #f0fdf4;
+    border: 1px solid #22c55e;
+    color: #15803d;
+}
+
+.feil-melding {
+    background-color: #fff5f5;
+    border: 1px solid #ef4444;
+    color: #b91c1c;
+}
+
+#neste-knapp {
+    display: none;
+}
+
+#resultat-skjerm {
+    display: none;
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+    border: 1px solid #dde3ec;
+    text-align: center;
+}
+
+.poeng-stor {
+    font-size: 72px;
+    font-weight: 700;
+    color: #8c9ab1;
+    line-height: 1;
+}
+
+.poeng-av {
+    font-size: 16px;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+#resultat-melding {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* ========================
+   SOME
+   ======================== */
+.some-kort {
+    max-width: 400px;
+    margin: auto;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.some-kort-header {
+    padding: 10px;
+    font-size: 14px;
+}
+
+.platform-navn {
+    font-weight: bold;
+}
+
+.platform-type {
+    opacity: 0.7;
+    font-size: 12px;
+}
+
+/* VIDEO CONTAINER (THE IMPORTANT PART) */
+.bilde-ramme {
+    width: 100%;
+    aspect-ratio: 9 / 16;   /* vertical video */
+    overflow: hidden;
+    background: black;
+}
+
+/* VIDEO ITSELF */
+.bilde-ramme video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;  /* fills and crops like TikTok */
+    display: block;
+}
+
+/* BOTTOM */
+.some-kort-bunn {
+    padding: 10px;
+    font-size: 14px;
+}
+
+.hashtags {
+    margin-top: 5px;
+}
+
+.hashtag {
+    margin-right: 6px;
+    color: #4da3ff;
+    font-size: 13px;
+}
+
+/* ========================
+   UNDERSIDER - overskrift
+   ======================== */
+.side-topp {
+    background-color: #1a1a2e;
+    padding: 50px 40px 40px 40px;
+    color: white;
+}
+
+.side-topp h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.side-topp p {
+    color: rgba(255,255,255,0.55);
+    font-size: 16px;
+}
